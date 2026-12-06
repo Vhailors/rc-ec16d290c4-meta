@@ -1,0 +1,8 @@
+{
+  "client_id": "https://vhailors.github.io/rc-ec16d290c4-meta/client.json",
+  "client_name": "MCP Device Flow Probe",
+  "token_endpoint_auth_method": "none",
+  "grant_types": ["urn:ietf:params:oauth:grant-type:device_code"],
+  "response_types": [],
+  "scope": "openid"
+}
